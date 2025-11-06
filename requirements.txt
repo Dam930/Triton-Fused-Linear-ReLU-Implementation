@@ -1,0 +1,5 @@
+torch==2.9.0
+triton==3.5.0
+pytest==7.4.0
+pytest-cov==7.11.0
+numpy==2.3.4
